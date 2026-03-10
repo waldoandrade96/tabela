@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Ficha de Inscrição</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <table border="1" cellpadding="10" cellspacing="0" align="center">
+            <tr>
+                <td>
+                    <h2 align="center">Ficha de Inscrição</h2>
+                    <hr>
+                    
+                    <table border="0" width="100%">
+                        <tr>
+                            <td>Nome do candidato:</td>
+                            <td colspan="3">
+                                <input type="text" name="nome" size="60">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Endereço:</td>
+                            <td colspan="3">
+                                <input type="text" name="endereco" size="60">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>CEP:</td>
+                            <td>
+                                <input type="text" name="cep" size="10">
+                            </td>
+                            <td>
+                                <select name="cidade">
+                                    <option value="">-- Cidade --</option>
+                                    <option value="brasilia">Brasília</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select name="uf">
+                                    <option value="">-- UF --</option>
+                                    <option value="df">DF</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Telefone:</td>
+                            <td>
+                                <input type="text" name="ddd" size="3">
+                            </td>
+                            <td>
+                                <input type="text" name="tel_prefixo" size="15">
+                            </td>
+                            <td>
+                                <input type="text" name="tel_sufixo" size="15">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>RG:</td>
+                            <td>
+                                <input type="text" name="rg" size="15">
+                            </td>
+                            <td align="right">CPF:</td>
+                            <td>
+                                <input type="text" name="cpf" size="15">
+                                &nbsp;&nbsp;
+                                Sexo: 
+                                <input type="radio" name="sexo" value="mas"> Mas.
+                                <input type="radio" name="sexo" value="fem"> Fem.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Escolaridade:</td>
+                            <td>
+                                <select name="escolaridade">
+                                    <option value="">-- Selecione --</option>
+                                    <option value="superior">Superior Cursando</option>
+                                </select>
+                            </td>
+                            <td align="right">Email:</td>
+                            <td>
+                                <input type="email" name="email" size="30">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Curso:</td>
+                            <td>
+                                <select name="curso">
+                                    <option value="">-- Selecione --</option>
+                                    <option value="si">Sistemas de Informação</option>
+                                </select>
+                            </td>
+                            <td align="right">Senha de acompanhamento:</td>
+                            <td>
+                                <input type="password" name="senha" size="15">
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
